@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Hello Devops/SRE
 This is new feature
 Login feature
